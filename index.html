@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>StudySphere</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>StudySphere</h1>
+
+    <p>
+        Student Productivity Website
+    </p>
+
+    <button onclick="toggleDarkMode()">
+        Dark Mode
+    </button>
+
+</header>
+
+<section>
+
+    <h2>Add Study Task</h2>
+
+    <input type="text"
+           id="taskInput"
+           placeholder="Enter your task">
+
+    <button onclick="addTask()">
+        Add Task
+    </button>
+
+</section>
+
+<section>
+
+    <h2>Your Tasks</h2>
+
+    <ul id="taskList"></ul>
+
+</section>
+
+<section>
+
+    <h2>Motivation</h2>
+
+    <p id="quote">
+        Click the button below
+    </p>
+
+    <button onclick="showQuote()">
+        Show Quote
+    </button>
+
+</section>
+
+<footer>
+
+    <p>Made by Tomas</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
